@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yangi mashina qo‘shish</title>
+    <link rel="stylesheet" href="css/creat.css">
+</head>
+<body>
+    <a href="index.html">
+        <button class="orqaga">Orqaga</button>
+    </a>
+
+    <form id="carForm">
+      <h3>Yangi mashina qo‘shish</h3>
+
+      <label>Name: <input type="text" name="name" required /></label>
+      <label>Trim: <input type="text" name="trim" /></label>
+      <label>Generation: <input type="text" name="generation" /></label>
+      <label>Color Name: <input type="text" name="colorName" /></label>
+      <label>Color Code: <input type="color" name="color" /></label>
+      <label>Category: <input type="text" name="category" /></label>
+      <label>Year: <input type="number" name="year" /></label>
+      <label>Max Speed: <input type="number" name="maxSpeed" /></label>
+      <label>Door Count: <input type="number" name="doorCount" /></label>
+      <label>Seat Count: <input type="number" name="seatCount" /></label>
+      <label>Acceleration: <input type="text" name="acceleration" /></label>
+      <label>Engine: <input type="text" name="engine" /></label>
+      <label>Horsepower: <input type="number" name="horsepower" /></label>
+      <label>Fuel Type: <input type="text" name="fuelType" /></label>
+      <label>Country: <input type="text" name="country" /></label>
+      <label>Description: <textarea name="description"></textarea></label>
+
+      <fieldset>
+        <legend>Fuel Consumption</legend>
+        <label>City: <input type="number" step="0.1" name="fuelCity" /></label>
+        <label>Highway: <input type="number" step="0.1" name="fuelHighway" /></label>
+        <label>Combined: <input type="number" step="0.1" name="fuelCombined" /></label>
+      </fieldset>
+
+      <button type="submit">Qo‘shish</button>
+    </form>
+
+    <script type="module" src="js/create.js"></script>
+</body>
+</html>

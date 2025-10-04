@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karvon Motors</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header container">
+    <div class="header-div">
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Karvon Motors">
+      </a>
+      <div class="brand">Karvon Motors</div>
+      <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Karvon Motors">
+      </a>
+    </div>
+  </header>
+
+  <div id="loader" class="loader skeleton-div container hidden">Yuklanmoqda...</div>
+
+  <main>
+    <a href="create.html">
+      <div class="container div-button">
+        <button class="qoshish-btn">Qo'shish</button>
+      </div>
+    </a>
+
+    <section class="cars container" id="carsList">
+      <template id="carsTemplate">
+        <div class="cars-bolak">
+            <h4 class="car-name"></h4>
+            <h4 class="car-trim"></h4>
+            <h4 class="car-generation"></h4>
+            <h4 class="car-color">
+              Color: <span class="color-name"></span>
+              <span class="color-circle"></span>
+            </h4>
+            <h4 class="car-category"></h4>
+            <h4 class="car-year"></h4>
+            <h4 class="car-speed"></h4>
+            <h4 class="car-doorCount"></h4>
+            <h4 class="car-seatCount"></h4>
+            <h4 class="car-acceleration"></h4>
+            <h4 class="car-engine"></h4>
+            <h4 class="car-horsepower"></h4>
+            <h4 class="car-fuelType"></h4>
+            <h4 class="car-country"></h4>
+            <h4 class="car-description"></h4>
+            <div class="city-combined">
+              <h5 class="car-city"></h5>
+              <h5 class="car-highway"></h5>
+              <h5 class="car-combined"></h5>
+            </div>
+            <div class="btn-delete">
+              <button class="delete-btn" data-id="">Delete</button>
+            </div>
+        </div>
+      </template>
+    </section>
+  </main>
+
+  <footer class="footer container"></footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

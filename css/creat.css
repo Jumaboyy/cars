@@ -1,0 +1,109 @@
+
+
+.orqaga{
+    margin-top: 10px;
+    border: 1px solid red;
+    margin-left: -10px
+}
+
+
+
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f9fc;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  margin: 0;
+  padding: 30px;
+}
+
+
+#carForm {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+#carForm h3 {
+  margin: 0 0 10px;
+  text-align: center;
+  font-size: 22px;
+  color: #333;
+}
+
+#carForm label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  color: #444;
+  gap: 5px;
+}
+
+#carForm input,
+#carForm textarea,
+#carForm select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+
+#carForm input:focus,
+#carForm textarea:focus,
+#carForm select:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,123,255,0.4);
+}
+
+
+#carForm textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+
+#carForm fieldset {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+#carForm legend {
+  padding: 0 8px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+
+#carForm button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #007bff;
+  color: #fff;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+#carForm button:hover {
+  background: #0056b3;
+}
+
+#carForm button:active {
+  transform: scale(0.97);
+}

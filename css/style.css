@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Russo+One&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1250px;
+}
+
+.header{
+    border: 1px solid red;
+    margin-top: 30px;
+    width: 1100px;
+    border-radius: 10px;
+    font-family: "Lato";
+}
+
+.header-div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header img{
+    width: 100px;
+    height: 100px;
+}
+.brand{
+    font-size: 32px;
+}
+
+
+/* category section*/
+
+.category{
+    margin-top: 20px;
+}
+
+
+
+
+.cars{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+}
+
+
+/* cars-bolak */
+.cars-bolak{
+    width: 300px;
+    margin-top: 20px;
+    border-top: 1px solid red;
+    border-left: 1px solid blue;
+    border-right: 1px solid blue;
+    border-bottom: 1px solid red;
+    border-radius: 8px;
+}
+
+
+/* car-img */
+.car-img{
+    width: 290px;
+    height: 250px;
+    border-radius: 8px;
+}
+
+.car-name{
+    text-align: center;
+    margin-top: 10px;
+    font-family: "Lato";
+    font-size: 20px;
+    font-weight: 500;
+    color: blue;
+}
+.car-trim{
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.car-generation{
+    margin-left: 10px;
+}
+.car-color{
+    margin-left: 10px;
+}
+.car-category{
+    margin-left: 10px;
+}
+.car-year{
+    margin-left: 10px;
+}
+
+.car-speed {
+    margin-left: 10px;
+}
+
+.car-doorCount{
+    margin-left: 10px;
+}
+.car-seatCount{
+    margin-left: 10px;
+}
+.car-acceleration{
+    margin-left: 10px;
+}
+.car-engine{
+    margin-left: 10px;
+}
+.car-horsepower{
+    margin-left: 10px;
+}
+.car-fuelType{
+    margin-left: 10px;
+}
+.car-country{
+    margin-left: 10px;
+}
+.car-description{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+.city-combined{
+    display: flex;
+    margin-left: 10px;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    margin-right: 10px;
+}
+
+
+
+
+/* car color */
+
+.color-circle {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%; 
+  margin-right: 5px;
+  vertical-align: middle;
+  border: 1px solid #333;
+  margin-left: 10px;
+}
+
+/* skeleton */
+
+.hidden {
+  display: none !important;
+}
+
+.loader {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.skeleton-div {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(270px, 1fr));
+  gap: 20px;
+}
+
+.cars-skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #e0e0e0 25%, #f7f7f7 50%, #e0e0e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 8px;
+  margin: 6px 0;
+}
+
+
+.img-skeleton {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+}
+
+.line {
+  height: 14px;
+  width: 100%;
+  border-radius: 6px;
+}
+
+.line.short {
+  width: 60%;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+
+
+/* responsive */
+
+@media (max-width: 1570px) {
+    .header{
+        width: 950px;
+    }
+    .cars{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        width: 950px;
+    }
+    .loader{
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        width: 950px;
+    }
+    .oxirgi{
+        display: none;
+    }
+
+}
+
+@media (max-width: 1225px){
+    .header{
+        width: 700px;
+    }
+    .loader{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        width: 700px;
+    }
+    .cars{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        width: 700px;
+    }
+}
+@media (max-width: 900px){
+    .header{
+        width: 450px;
+    }
+    .loader{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        width: 350px;
+    }
+    .cars{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        width: 350px;
+    }
+}
+
+
+/* btn-delete */
+.btn-delete{
+    text-align: center;
+    margin-bottom: 10px;  
+}
+
+.btn-delete button{
+    background-color: green;
+    padding: 5px;
+    border-radius: 8px;
+    border: 2px solid red;
+    color: white;
+}
+.btn-delete button:hover{
+    background-color: red;
+    border: 2px solid greenyellow;
+
+}
+
+/* div-button */
+
+.div-button{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.qoshish-btn{
+    padding: 5px 15px;
+    border-radius: 10px;
+    border: 1px solid red;
+}
+
+.qoshish-btn:hover{
+    border: 2px solid greenyellow;
+}
+
+
+/* message */
+
+.message{
+    border: 1px solid black;
+    padding: 5px;position: absolute;
+    top: 20px;
+}
